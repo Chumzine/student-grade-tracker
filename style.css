@@ -92,6 +92,7 @@ button:hover {
 }
 
 .delete-btn {
+    width: auto;
     background-color: #b85c5c;
     color: white;
     border: none;
@@ -120,7 +121,7 @@ h3 {
 }
 
 #average-grade {
-    color: #FFD166;
+    color: #09983e;
     font-size: 1.5rem;
     font-weight: bold;
 }
